@@ -1,0 +1,7 @@
+*.dxf -text
+*.dcl -text
+*.lsp -text
+*.csv -text
+*.pdf binary
+*.mp4 binary
+*.png binary
